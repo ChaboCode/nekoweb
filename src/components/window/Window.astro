@@ -1,0 +1,52 @@
+---
+import BottomIndicator from "./BottomIndicator.astro";
+
+const { title, width, height, content = [] } = Astro.props;
+---
+
+<script>
+    class TempleOSWindow extends HTMLElement {
+        connectedCallback() {
+            const {title, width, height, content} = this.dataset
+
+            this.renderWindow(content)
+        }
+
+        renderWindow(content) {
+            const H = "Í";
+            const V = "º";
+            const TL = "É";
+            const TR = "»";
+            const BL = "È";
+            const BR = "¼";
+            console.log(content);
+            console.log(`${H}`)
+
+            this.innerHTML += H+H+H+H+H
+        }
+    }
+
+    customElements.define('tos-window', TempleOSWindow)
+</script>
+
+<tos-window class="window" data-content={content}>
+    <p>
+        <!-- TITLE -->
+        ╔<a class="window-menu" href="#">MENU</a>═══════<marquee
+            class="window-title"
+            width="243">{title}</marquee
+        >════════[X]╗
+        <!-- -->║ <span class="window-body"
+            >Working on this, one line of CSS and two lines
+        </span> ║
+        <!-- -->║ <span class="window-body">of JS per year... </span>║
+        <!-- -->║ ║
+        <!-- -->║ ║
+        <!-- -->║ ║
+        <!-- -->║ ║
+        <!-- -->║ ║
+        <!-- -->║ ║
+        <!-- -->╚══════════════════════════════════════<BottomIndicator
+        />════════╝
+    </p>
+</tos-window>

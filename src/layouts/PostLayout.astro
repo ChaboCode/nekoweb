@@ -1,0 +1,25 @@
+---
+import Menu from "../components/window/Menu.astro";
+import Layout from "./Layout.astro";
+---
+
+<Layout>
+    <main>
+        <Menu />
+        <slot />
+    </main>
+
+    <style>
+        main {
+            border: 3px double blue;
+            padding: 3px;
+            width: calc(48 * 8px);
+            height: 100%;
+            overflow: scroll;
+        }
+
+        p {
+            margin: none;
+        }
+    </style>
+</Layout>

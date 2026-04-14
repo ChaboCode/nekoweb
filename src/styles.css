@@ -1,0 +1,108 @@
+@font-face {
+    font-family: DOS;
+    src: url('/public/templeos_font.woff2');
+}
+
+html, pre {
+    font-family: DOS, monospace;
+    font-size: 8px;
+}
+
+p {
+    line-height: 1;
+    letter-spacing: 0;
+}
+
+body, html {
+    height: 100dvh;
+    padding: 0;
+    margin: 0;
+    background-color: blue;
+}
+
+h1, h2, h3, h4 {
+    font-weight: normal;
+    font-size: inherit;
+    text-align: center;
+}
+
+h1, b, i, strong, em {
+    color: blue;
+    font-weight: inherit;
+    text-decoration: none;
+    font-style: inherit;
+}
+
+a {
+    color: red;
+}
+
+a:visited {
+    color: blue;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+img {
+    width: 300px;
+}
+
+.wrapper {
+    border: 3px solid black;
+    padding: 3px;
+    width: 800px;
+    min-height: 600px;
+    margin: auto;
+    background-color: white;
+}
+
+.window {
+    font-family: DOS, monospace;
+    white-space: pre;
+    color: blue;
+}
+
+.window-menu {
+    background-color: blue;
+    color: white;
+    text-decoration: none;
+
+    animation-name: menu-blink;
+    animation-duration: 400ms;
+    animation-iteration-count: infinite;
+    animation-timing-function: step-end;
+}
+
+.window-title {
+    background-color: blue;
+    color: white;
+}
+
+.window-body {
+    color: black;
+}
+
+.link {
+    text-decoration: underline;
+    color: red;
+}
+
+@keyframes menu-blink {
+    0% {
+        background-color: blue;
+        color: white;
+    }
+
+    50% {
+        background-color: white;
+        color: blue;
+    }
+    
+    100% {
+        background-color: blue;
+        color: white;
+    }
+}

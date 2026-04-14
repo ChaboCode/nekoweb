@@ -1,0 +1,22 @@
+---
+
+---
+
+<script>
+    function setIndicatorText(text: string) {
+        document.querySelector("#window-indicator").innerHTML = text;
+    }
+    window.addEventListener("mousemove", (ev) => {
+        const tag = ev.target.tagName;
+        switch (tag) {
+            case "A":
+                setIndicatorText("LK═");
+                break;
+            default:
+                setIndicatorText("TX═");
+                break;
+        }
+    });
+
+    // XD?
+</script><span id="window-indicator">EOF</span>
